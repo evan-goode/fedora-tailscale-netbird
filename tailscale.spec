@@ -9,7 +9,7 @@
 
 # https://github.com/tailscale/tailscale
 %global goipath         github.com/tailscale/tailscale
-Version:                1.98.10
+Version:                1.102.5
 
 %if 0%{?rhel}
 %gometa
@@ -56,35 +56,43 @@ Provides:       bundled(golang(github.com/andybalholm/brotli)) = v1.1.0
 # BSD-3-Clause
 Provides:       bundled(golang(github.com/atotto/clipboard)) = v0.1.4
 # Apache-2.0 OR BSD-3-Clause
-Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2)) = v1.41.0
+Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2)) = v1.42.1
 # Apache-2.0
-Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/config)) = v1.29.5
+Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/config)) = v1.32.17
 # Apache-2.0
 Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/feature/s3/manager)) = v1.17.58
 # Apache-2.0
+Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/service/ec2)) = v1.316.1
+# Apache-2.0
 Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/service/s3)) = v1.75.3
 # Apache-2.0
-Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/service/ssm)) = v1.44.7
+Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/service/ssm)) = v1.45.0
 # MIT
 Provides:       bundled(golang(github.com/axiomhq/hyperloglog)) = v0.0.0~20240319100328~84253e514e02
 # BSD-3-Clause
-Provides:       bundled(golang(github.com/bradfitz/go-tool-cache)) = v0.0.0~20260216153636~9e5201344fe5
+Provides:       bundled(golang(github.com/bradfitz/go-tool-cache)) = v0.0.0~20260722201841~0bb331e19f64
 # BSD-3-Clause
-Provides:       bundled(golang(github.com/bradfitz/monogok)) = v0.0.0~20260429173803~229ef7981a6b
+Provides:       bundled(golang(github.com/bradfitz/monogok)) = v0.0.0~20260630033929~b1eef977b41f
+# BSD-3-Clause
+Provides:       bundled(golang(github.com/bradfitz/qemu-guest-kragent)) = v0.0.0~20240513123539~55a43ea02a03
 # MPL-2.0
 Provides:       bundled(golang(github.com/bramvdbogaerde/go-scp)) = v1.4.0
 # MIT
+Provides:       bundled(golang(github.com/chromedp/cdproto)) = v0.0.0~20260321001828~e3e3800016bc
+# MIT
+Provides:       bundled(golang(github.com/chromedp/chromedp)) = v0.15.1
+# MIT
 Provides:       bundled(golang(github.com/cilium/ebpf)) = v0.16.0
 # ISC
-Provides:       bundled(golang(github.com/coder/websocket)) = v1.8.12
+Provides:       bundled(golang(github.com/coder/websocket)) = v1.8.14
 # Apache-2.0
 Provides:       bundled(golang(github.com/coreos/go-iptables)) = v0.7.1~0.20240112124308~65c67c9f46e6
 # Apache-2.0
 Provides:       bundled(golang(github.com/coreos/go-systemd)) = v0.0.0~20191104093116~d3cd4ed1dbcf
 # BSD-3-Clause
-Provides:       bundled(golang(github.com/creachadair/mds)) = v0.25.9
+Provides:       bundled(golang(github.com/creachadair/mds)) = v0.25.13
 # BSD-3-Clause
-Provides:       bundled(golang(github.com/creachadair/msync)) = v0.7.1
+Provides:       bundled(golang(github.com/creachadair/msync)) = v0.8.1
 # BSD-3-Clause
 Provides:       bundled(golang(github.com/creachadair/taskgroup)) = v0.13.2
 # MIT
@@ -93,6 +101,8 @@ Provides:       bundled(golang(github.com/creack/pty)) = v1.1.24
 Provides:       bundled(golang(github.com/dblohm7/wingoes)) = v0.0.0~20240119213807~a09d6be7affa
 # Apache-2.0
 Provides:       bundled(golang(github.com/digitalocean/go-smbios)) = v0.0.0~20180907143718~390a4f403a8e
+# MIT
+Provides:       bundled(golang(github.com/diskfs/go-diskfs)) = v1.9.3
 # Apache-2.0
 Provides:       bundled(golang(github.com/distribution/reference)) = v0.6.0
 # MIT
@@ -112,21 +122,31 @@ Provides:       bundled(golang(github.com/fxamacker/cbor/v2)) = v2.9.0
 # MIT
 Provides:       bundled(golang(github.com/gaissmai/bart)) = v0.26.1
 # BSD-3-Clause
-Provides:       bundled(golang(github.com/go-json-experiment/json)) = v0.0.0~20250813024750~ebf49471dced
+Provides:       bundled(golang(github.com/go-json-experiment/json)) = v0.0.0~20260214004413~d219187c3433
 # Apache-2.0
 Provides:       bundled(golang(github.com/go-logr/zapr)) = v1.3.0
 # MIT
 Provides:       bundled(golang(github.com/go-ole/go-ole)) = v1.3.0
+# BSD-3-Clause
+Provides:       bundled(golang(github.com/go4org/hashtriemap)) = v0.0.0~20251130024219~545ba229f689
 #
 Provides:       bundled(golang(github.com/go4org/plan9netshell)) = v0.0.0~20250324183649~788daa080737
 # BSD-2-Clause
-Provides:       bundled(golang(github.com/godbus/dbus/v5)) = v5.1.1~0.20230522191255~76236955d466
+Provides:       bundled(golang(github.com/godbus/dbus/v5)) = v5.2.2
 # BSD-3-Clause
 Provides:       bundled(golang(github.com/gokrazy/breakglass)) = v0.0.0~20251229072214~9dbc0478d486
+# BSD-3-Clause
+Provides:       bundled(golang(github.com/gokrazy/firmware)) = v0.0.0~20260522070551~527ce0ed43cf
 # BSD-3-Clause OR MIT
 Provides:       bundled(golang(github.com/gokrazy/gokrazy)) = v0.0.0~20260418085648~c38c3134b8a7
 # BSD-3-Clause
-Provides:       bundled(golang(github.com/gokrazy/kernel.arm64)) = v0.0.0~20260403054012~807489e0272a
+Provides:       bundled(golang(github.com/gokrazy/kernel.amd64)) = v0.0.0~20260705070735~de680abf072b
+# BSD-3-Clause
+Provides:       bundled(golang(github.com/gokrazy/kernel.arm64)) = v0.0.0~20260705071517~37841c4d6ff1
+# BSD-3-Clause
+Provides:       bundled(golang(github.com/gokrazy/kernel.rpi)) = v0.0.0~20251127164438~9778ec0261de
+# BSD-3-Clause
+Provides:       bundled(golang(github.com/gokrazy/rpi-eeprom)) = v0.0.0~20260518070910~95f7328a8228
 # BSD-3-Clause
 Provides:       bundled(golang(github.com/gokrazy/serial-busybox)) = v0.0.0~20250119153030~ac58ba7574e7
 # Apache-2.0
@@ -164,23 +184,23 @@ Provides:       bundled(golang(github.com/illarion/gonotify/v3)) = v3.0.2
 # Apache-2.0
 Provides:       bundled(golang(github.com/inetaf/tcpproxy)) = v0.0.0~20250203165043~ded522cbd03f
 # BSD-3-Clause
-Provides:       bundled(golang(github.com/insomniacslk/dhcp)) = v0.0.0~20231206064809~8c70d406f6d2
+Provides:       bundled(golang(github.com/insomniacslk/dhcp)) = v0.0.0~20240129002554~15c9b8791914
 # MIT
 Provides:       bundled(golang(github.com/jellydator/ttlcache/v3)) = v3.1.0
 # MIT
-Provides:       bundled(golang(github.com/jsimonetti/rtnetlink)) = v1.4.0
+Provides:       bundled(golang(github.com/jsimonetti/rtnetlink)) = v1.4.1
 # MIT
 Provides:       bundled(golang(github.com/kballard/go-shellquote)) = v0.0.0~20180428030007~95032a82bc51
 # BSD-2-Clause
 Provides:       bundled(golang(github.com/kdomanski/iso9660)) = v0.4.0
 # BSD-3-Clause OR Apache-2.0 OR MIT
-Provides:       bundled(golang(github.com/klauspost/compress)) = v1.18.5
+Provides:       bundled(golang(github.com/klauspost/compress)) = v1.19.1
 # BSD-3-Clause
 Provides:       bundled(golang(github.com/kortschak/wol)) = v0.0.0~20200729010619~da482cc4850a
 # MIT
-Provides:       bundled(golang(github.com/mattn/go-colorable)) = v0.1.13
+Provides:       bundled(golang(github.com/mattn/go-colorable)) = v0.1.15
 # MIT
-Provides:       bundled(golang(github.com/mattn/go-isatty)) = v0.0.20
+Provides:       bundled(golang(github.com/mattn/go-isatty)) = v0.0.23
 # MIT
 Provides:       bundled(golang(github.com/mdlayher/genetlink)) = v1.3.2
 # MIT
@@ -200,9 +220,9 @@ Provides:       bundled(golang(github.com/pkg/errors)) = v0.9.1
 # BSD-2-Clause
 Provides:       bundled(golang(github.com/pkg/sftp)) = v1.13.6
 # Apache-2.0 OR BSD-3-Clause
-Provides:       bundled(golang(github.com/prometheus/client_golang)) = v1.23.0
+Provides:       bundled(golang(github.com/prometheus/client_golang)) = v1.23.2
 # Apache-2.0
-Provides:       bundled(golang(github.com/prometheus/common)) = v0.65.0
+Provides:       bundled(golang(github.com/prometheus/common)) = v0.69.0
 # Apache-2.0
 Provides:       bundled(golang(github.com/prometheus/prometheus)) = v0.49.2~0.20240125131847~c3b8ef1694ff
 # MIT
@@ -212,7 +232,7 @@ Provides:       bundled(golang(github.com/safchain/ethtool)) = v0.3.0
 # MIT
 Provides:       bundled(golang(github.com/skip2/go-qrcode)) = v0.0.0~20200617195104~da1b6568686e
 # BSD-3-Clause
-Provides:       bundled(golang(github.com/studio-b12/gowebdav)) = v0.9.0
+Provides:       bundled(golang(github.com/studio-b12/gowebdav)) = v0.13.0
 # MIT
 Provides:       bundled(golang(github.com/tailscale/certstore)) = v0.1.1~0.20260409135935~3638fb84b77d
 # BSD-3-Clause
@@ -221,10 +241,8 @@ Provides:       bundled(golang(github.com/tailscale/depaware)) = v0.0.0~20251001
 Provides:       bundled(golang(github.com/tailscale/gliderssh)) = v0.3.4~0.20260716005906~1a0f895faf28
 # BSD-3-Clause
 Provides:       bundled(golang(github.com/tailscale/goexpect)) = v0.0.0~20210902213824~6e8c725cea41
-# Apache-2.0
-Provides:       bundled(golang(github.com/tailscale/gokrazy-kernel)) = v0.0.0~20240728225134~3d23beabda2e
 # BSD-3-Clause
-Provides:       bundled(golang(github.com/tailscale/golang-x-crypto)) = v0.0.0~20250404221719~a5573b049869
+Provides:       bundled(golang(github.com/tailscale/golang-x-crypto)) = v0.0.0~20260720153645~2ba0bf7866ed
 # BSD-3-Clause
 Provides:       bundled(golang(github.com/tailscale/hujson)) = v0.0.0~20260302212456~ecc657c15afd
 # BSD-3-Clause
@@ -234,15 +252,17 @@ Provides:       bundled(golang(github.com/tailscale/netlink)) = v1.1.1~0.2024082
 # BSD-3-Clause
 Provides:       bundled(golang(github.com/tailscale/peercred)) = v0.0.0~20250107143737~35a0c7bd7edc
 # BSD-3-Clause
+Provides:       bundled(golang(github.com/tailscale/policybottest)) = v0.0.0~20260626205140~6863b672b210
+# BSD-3-Clause
 Provides:       bundled(golang(github.com/tailscale/setec)) = v0.0.0~20251203133219~2ab774e4129a
 # BSD-3-Clause
-Provides:       bundled(golang(github.com/tailscale/ts-gokrazy)) = v0.0.0~20260429180033~fe741c6deb44
+Provides:       bundled(golang(github.com/tailscale/ts-gokrazy)) = v0.0.0~20260630224145~b83088f2e52e
 # BSD-3-Clause
 Provides:       bundled(golang(github.com/tailscale/web-client-prebuilt)) = v0.0.0~20250124233751~d4cd19a26976
 # BSD-3-Clause
 Provides:       bundled(golang(github.com/tailscale/wf)) = v0.0.0~20240214030419~6fbb0a674ee6
 # MIT
-Provides:       bundled(golang(github.com/tailscale/wireguard-go)) = v0.0.0~20260622165914~65d8d42c9a5a
+Provides:       bundled(golang(github.com/tailscale/wireguard-go)) = v0.0.0~20260715223240~2e01ba5b00f0
 # BSD-3-Clause
 Provides:       bundled(golang(github.com/tailscale/xnet)) = v0.0.0~20240729143630~8497ac4dab2e
 # 0BSD
@@ -264,7 +284,7 @@ Provides:       bundled(golang(go4.org/netipx)) = v0.0.0~20231129151722~fdeea329
 # BSD-3-Clause
 Provides:       bundled(golang(golang.org/x/crypto)) = v0.54.0
 # BSD-3-Clause
-Provides:       bundled(golang(golang.org/x/exp)) = v0.0.0~20250620022241~b7579e27df2b
+Provides:       bundled(golang(golang.org/x/exp)) = v0.0.0~20260410095643~746e56fc9e2f
 # BSD-3-Clause
 Provides:       bundled(golang(golang.org/x/mod)) = v0.37.0
 # BSD-3-Clause
@@ -278,7 +298,7 @@ Provides:       bundled(golang(golang.org/x/sys)) = v0.47.0
 # BSD-3-Clause
 Provides:       bundled(golang(golang.org/x/term)) = v0.45.0
 # BSD-3-Clause
-Provides:       bundled(golang(golang.org/x/time)) = v0.12.0
+Provides:       bundled(golang(golang.org/x/time)) = v0.15.0
 # BSD-3-Clause
 Provides:       bundled(golang(golang.org/x/tools)) = v0.47.0
 # MIT
@@ -315,6 +335,20 @@ Provides:       bundled(golang(sigs.k8s.io/yaml)) = v1.6.0
 Provides:       bundled(golang(software.sslmate.com/src/go-pkcs12)) = v0.4.0
 # MIT
 Provides:       bundled(golang(tailscale.com/client/tailscale/v2)) = v2.9.0
+# Apache-2.0
+Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/service/signin)) = v1.0.11
+# MIT
+Provides:       bundled(golang(github.com/bmatcuk/doublestar/v4)) = v4.10.0
+# BSD-3-Clause
+Provides:       bundled(golang(github.com/google/go-github/v82)) = v82.0.0
+# Apache-2.0
+Provides:       bundled(golang(github.com/palantir/policy-bot)) = v1.41.1
+# MIT
+Provides:       bundled(golang(github.com/rs/zerolog)) = v1.34.0
+# MIT
+Provides:       bundled(golang(github.com/shurcooL/githubv4)) = v0.0.0~20260209031235~2402fdf4a9ed
+# MIT
+Provides:       bundled(golang(github.com/shurcooL/graphql)) = v0.0.0~20240915155400~7ee5256398cf
 # MIT
 Provides:       bundled(golang(9fans.net/go)) = v0.0.8~0.20250307142834~96bdba94b63f
 # MIT
@@ -350,6 +384,8 @@ Provides:       bundled(golang(github.com/asaskevich/govalidator)) = v0.0.0~2023
 # BSD-2-Clause
 Provides:       bundled(golang(github.com/beevik/ntp)) = v0.3.0
 # MIT
+Provides:       bundled(golang(github.com/benbjohnson/immutable)) = v0.4.3
+# MIT
 Provides:       bundled(golang(github.com/blang/semver/v4)) = v4.0.0
 # MIT
 Provides:       bundled(golang(github.com/boltdb/bolt)) = v1.3.1
@@ -363,6 +399,8 @@ Provides:       bundled(golang(github.com/catenacyber/perfsprint)) = v0.7.1
 Provides:       bundled(golang(github.com/ccojocar/zxcvbn-go)) = v1.0.2
 # BSD-3-Clause
 Provides:       bundled(golang(github.com/chai2010/gettext-go)) = v1.0.2
+# MIT
+Provides:       bundled(golang(github.com/chromedp/sysutil)) = v1.1.0
 # MIT
 Provides:       bundled(golang(github.com/ckaznocha/intrange)) = v0.1.0
 # Apache-2.0
@@ -408,6 +446,12 @@ Provides:       bundled(golang(github.com/go-viper/mapstructure/v2)) = v2.4.0
 # MIT
 Provides:       bundled(golang(github.com/gobuffalo/flect)) = v1.0.3
 # MIT
+Provides:       bundled(golang(github.com/gobwas/httphead)) = v0.1.0
+# MIT
+Provides:       bundled(golang(github.com/gobwas/pool)) = v0.2.1
+# MIT
+Provides:       bundled(golang(github.com/gobwas/ws)) = v1.4.0
+# MIT
 Provides:       bundled(golang(github.com/goccy/go-yaml)) = v1.12.0
 # BSD-3-Clause
 Provides:       bundled(golang(github.com/gokrazy/gokapi)) = v0.0.0~20250222071133~506fdb322775
@@ -422,7 +466,7 @@ Provides:       bundled(golang(github.com/google/gnostic-models)) = v0.7.0
 # BSD-3-Clause
 Provides:       bundled(golang(github.com/google/go-github/v66)) = v66.0.0
 # BSD-3-Clause
-Provides:       bundled(golang(github.com/google/go-querystring)) = v1.1.0
+Provides:       bundled(golang(github.com/google/go-querystring)) = v1.2.0
 # Apache-2.0
 Provides:       bundled(golang(github.com/google/renameio/v2)) = v2.0.2
 # Apache-2.0
@@ -446,7 +490,7 @@ Provides:       bundled(golang(github.com/hashicorp/go-msgpack/v2)) = v2.1.2
 # MPL-2.0
 Provides:       bundled(golang(github.com/hashicorp/go-multierror)) = v1.1.1
 # MPL-2.0
-Provides:       bundled(golang(github.com/hashicorp/golang-lru)) = v0.6.0
+Provides:       bundled(golang(github.com/hashicorp/golang-lru)) = v1.0.2
 # MIT
 Provides:       bundled(golang(github.com/jjti/go-spancheck)) = v0.5.3
 # MIT
@@ -485,8 +529,8 @@ Provides:       bundled(golang(github.com/moby/docker-image-spec)) = v1.3.1
 Provides:       bundled(golang(github.com/moby/moby/api)) = v1.54.1
 # Apache-2.0
 Provides:       bundled(golang(github.com/moby/moby/client)) = v0.4.0
-# Apache-2.0
-Provides:       bundled(golang(github.com/moby/spdystream)) = v0.5.0
+# Apache-2.0 OR BSD-3-Clause
+Provides:       bundled(golang(github.com/moby/spdystream)) = v0.5.1
 # Apache-2.0
 Provides:       bundled(golang(github.com/moby/term)) = v0.5.2
 # MIT
@@ -540,15 +584,13 @@ Provides:       bundled(golang(go.opentelemetry.io/otel/trace)) = v1.39.0
 # MIT
 Provides:       bundled(golang(go.uber.org/automaxprocs)) = v1.5.3
 # Apache-2.0
-Provides:       bundled(golang(go.yaml.in/yaml/v2)) = v2.4.2
+Provides:       bundled(golang(go.yaml.in/yaml/v2)) = v2.4.4
 # MIT OR Apache-2.0
 Provides:       bundled(golang(go.yaml.in/yaml/v3)) = v3.0.4
 # BSD-3-Clause
 Provides:       bundled(golang(golang.org/x/crypto/x509roots/fallback)) = v0.0.0~20260113154411~7d0074ccc6f1
 # BSD-3-Clause
 Provides:       bundled(golang(golang.org/x/telemetry)) = v0.0.0~20260625142307~59b4966ccb57
-# BSD-3-Clause
-Provides:       bundled(golang(golang.org/x/tools/go/packages/packagestest)) = v0.1.1~deprecated
 # BSD-3-Clause
 Provides:       bundled(golang(golang.org/x/xerrors)) = v0.0.0~20240716161551~93cc26a95ae9
 # Apache-2.0
@@ -616,33 +658,31 @@ Provides:       bundled(golang(github.com/ashanbrown/makezero)) = v1.1.1
 # Apache-2.0
 Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream)) = v1.6.8
 # Apache-2.0
-Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/credentials)) = v1.17.58
+Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/credentials)) = v1.19.16
 # Apache-2.0
-Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/feature/ec2/imds)) = v1.16.27
+Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/feature/ec2/imds)) = v1.18.23
 # Apache-2.0
-Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/internal/configsources)) = v1.4.16
+Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/internal/configsources)) = v1.4.30
 # Apache-2.0
-Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/internal/endpoints/v2)) = v2.7.16
+Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/internal/endpoints/v2)) = v2.7.30
 # Apache-2.0
-Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/internal/ini)) = v1.8.2
+Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/internal/v4a)) = v1.4.24
 # Apache-2.0
-Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/internal/v4a)) = v1.3.31
-# Apache-2.0
-Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding)) = v1.13.4
+Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding)) = v1.13.13
 # Apache-2.0
 Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/service/internal/checksum)) = v1.5.5
 # Apache-2.0
-Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/service/internal/presigned-url)) = v1.13.16
+Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/service/internal/presigned-url)) = v1.13.30
 # Apache-2.0
 Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/service/internal/s3shared)) = v1.18.12
 # Apache-2.0
-Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/service/sso)) = v1.24.14
+Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/service/sso)) = v1.30.17
 # Apache-2.0
-Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/service/ssooidc)) = v1.28.13
+Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/service/ssooidc)) = v1.35.21
 # Apache-2.0
-Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/service/sts)) = v1.41.5
+Provides:       bundled(golang(github.com/aws/aws-sdk-go-v2/service/sts)) = v1.42.1
 # Apache-2.0 OR BSD-3-Clause
-Provides:       bundled(golang(github.com/aws/smithy-go)) = v1.24.0
+Provides:       bundled(golang(github.com/aws/smithy-go)) = v1.27.3
 # MIT
 Provides:       bundled(golang(github.com/beorn7/perks)) = v1.0.1
 # MIT
@@ -876,7 +916,7 @@ Provides:       bundled(golang(github.com/opencontainers/image-spec)) = v1.1.1
 # MIT
 Provides:       bundled(golang(github.com/pelletier/go-toml/v2)) = v2.2.0
 # BSD-3-Clause
-Provides:       bundled(golang(github.com/pierrec/lz4/v4)) = v4.1.25
+Provides:       bundled(golang(github.com/pierrec/lz4/v4)) = v4.1.26
 # Apache-2.0
 Provides:       bundled(golang(github.com/pjbgf/sha1cd)) = v0.3.2
 # BSD-3-Clause
@@ -888,7 +928,7 @@ Provides:       bundled(golang(github.com/polyfloyd/go-errorlint)) = v1.4.8
 # Apache-2.0
 Provides:       bundled(golang(github.com/prometheus/client_model)) = v0.6.2
 # Apache-2.0
-Provides:       bundled(golang(github.com/prometheus/procfs)) = v0.16.1
+Provides:       bundled(golang(github.com/prometheus/procfs)) = v0.20.1
 # BSD-3-Clause
 Provides:       bundled(golang(github.com/quasilyte/go-ruleguard)) = v0.4.2
 # BSD-3-Clause
@@ -914,7 +954,7 @@ Provides:       bundled(golang(github.com/sashamelentyev/usestdlibvars)) = v1.25
 # Apache-2.0
 Provides:       bundled(golang(github.com/securego/gosec/v2)) = v2.19.0
 # MIT
-Provides:       bundled(golang(github.com/sergi/go-diff)) = v1.3.2~0.20230802210424~5b0b94c5c0d3
+Provides:       bundled(golang(github.com/sergi/go-diff)) = v1.4.0
 # MIT
 Provides:       bundled(golang(github.com/shazow/go-diff)) = v0.0.0~20160112020656~b6b7b6733b8c
 # MIT
@@ -998,7 +1038,7 @@ Provides:       bundled(golang(go.uber.org/multierr)) = v1.11.0
 # BSD-3-Clause
 Provides:       bundled(golang(golang.org/x/exp/typeparams)) = v0.0.0~20240314144324~c7f7c6466f7f
 # BSD-3-Clause
-Provides:       bundled(golang(golang.org/x/image)) = v0.27.0
+Provides:       bundled(golang(golang.org/x/image)) = v0.41.0
 # BSD-3-Clause
 Provides:       bundled(golang(golang.org/x/text)) = v0.40.0
 # Apache-2.0
@@ -1111,6 +1151,9 @@ install -dpm 600 %{buildroot}%{_localstatedir}/cache/tailscale
 
 
 %changelog
+* Wed Oct 28 2026 Jonathan Wright <jonathan@almalinux.org> - 1.102.5-1
+- update to 1.102.5
+
 * Wed Oct 28 2026 Jonathan Wright <jonathan@almalinux.org> - 1.98.10-1
 - update to 1.98.10
 - Fixes TS-2026-009 rhbz#2549876
