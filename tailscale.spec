@@ -9,7 +9,7 @@
 
 # https://github.com/tailscale/tailscale
 %global goipath         github.com/tailscale/tailscale
-Version:                1.98.8
+Version:                1.98.10
 
 %if 0%{?rhel}
 %gometa
@@ -21,7 +21,7 @@ Version:                1.98.8
 The easiest, most secure way to use WireGuard and 2FA.}
 
 Name:           tailscale
-Release:        2%{?dist}
+Release:        1%{?dist}
 Summary:        The easiest, most secure way to use WireGuard and 2FA
 
 # main source code is BSD-3-Clause
@@ -218,7 +218,7 @@ Provides:       bundled(golang(github.com/tailscale/certstore)) = v0.1.1~0.20260
 # BSD-3-Clause
 Provides:       bundled(golang(github.com/tailscale/depaware)) = v0.0.0~20251001183927~9c2ad255ef3f
 # BSD-3-Clause
-Provides:       bundled(golang(github.com/tailscale/gliderssh)) = v0.3.4~0.20260330083525~c1389c70ff89
+Provides:       bundled(golang(github.com/tailscale/gliderssh)) = v0.3.4~0.20260716005906~1a0f895faf28
 # BSD-3-Clause
 Provides:       bundled(golang(github.com/tailscale/goexpect)) = v0.0.0~20210902213824~6e8c725cea41
 # Apache-2.0
@@ -262,25 +262,25 @@ Provides:       bundled(golang(go4.org/mem)) = v0.0.0~20240501181205~ae6ca994474
 # BSD-3-Clause
 Provides:       bundled(golang(go4.org/netipx)) = v0.0.0~20231129151722~fdeea329fbba
 # BSD-3-Clause
-Provides:       bundled(golang(golang.org/x/crypto)) = v0.50.0
+Provides:       bundled(golang(golang.org/x/crypto)) = v0.54.0
 # BSD-3-Clause
 Provides:       bundled(golang(golang.org/x/exp)) = v0.0.0~20250620022241~b7579e27df2b
 # BSD-3-Clause
-Provides:       bundled(golang(golang.org/x/mod)) = v0.35.0
+Provides:       bundled(golang(golang.org/x/mod)) = v0.37.0
 # BSD-3-Clause
-Provides:       bundled(golang(golang.org/x/net)) = v0.53.0
+Provides:       bundled(golang(golang.org/x/net)) = v0.56.0
 # BSD-3-Clause
 Provides:       bundled(golang(golang.org/x/oauth2)) = v0.36.0
 # BSD-3-Clause
-Provides:       bundled(golang(golang.org/x/sync)) = v0.20.0
+Provides:       bundled(golang(golang.org/x/sync)) = v0.22.0
 # BSD-3-Clause
-Provides:       bundled(golang(golang.org/x/sys)) = v0.43.0
+Provides:       bundled(golang(golang.org/x/sys)) = v0.47.0
 # BSD-3-Clause
-Provides:       bundled(golang(golang.org/x/term)) = v0.42.0
+Provides:       bundled(golang(golang.org/x/term)) = v0.45.0
 # BSD-3-Clause
 Provides:       bundled(golang(golang.org/x/time)) = v0.12.0
 # BSD-3-Clause
-Provides:       bundled(golang(golang.org/x/tools)) = v0.44.0
+Provides:       bundled(golang(golang.org/x/tools)) = v0.47.0
 # MIT
 Provides:       bundled(golang(golang.zx2c4.com/wintun)) = v0.0.0~20230126152724~0fa3db229ce2
 # MIT
@@ -546,7 +546,7 @@ Provides:       bundled(golang(go.yaml.in/yaml/v3)) = v3.0.4
 # BSD-3-Clause
 Provides:       bundled(golang(golang.org/x/crypto/x509roots/fallback)) = v0.0.0~20260113154411~7d0074ccc6f1
 # BSD-3-Clause
-Provides:       bundled(golang(golang.org/x/telemetry)) = v0.0.0~20260409153401~be6f6cb8b1fa
+Provides:       bundled(golang(golang.org/x/telemetry)) = v0.0.0~20260625142307~59b4966ccb57
 # BSD-3-Clause
 Provides:       bundled(golang(golang.org/x/tools/go/packages/packagestest)) = v0.1.1~deprecated
 # BSD-3-Clause
@@ -1000,7 +1000,7 @@ Provides:       bundled(golang(golang.org/x/exp/typeparams)) = v0.0.0~2024031414
 # BSD-3-Clause
 Provides:       bundled(golang(golang.org/x/image)) = v0.27.0
 # BSD-3-Clause
-Provides:       bundled(golang(golang.org/x/text)) = v0.36.0
+Provides:       bundled(golang(golang.org/x/text)) = v0.40.0
 # Apache-2.0
 Provides:       bundled(golang(gomodules.xyz/jsonpatch/v2)) = v2.4.0
 # BSD-3-Clause
@@ -1111,6 +1111,10 @@ install -dpm 600 %{buildroot}%{_localstatedir}/cache/tailscale
 
 
 %changelog
+* Wed Oct 28 2026 Jonathan Wright <jonathan@almalinux.org> - 1.98.10-1
+- update to 1.98.10
+- Fixes TS-2026-009 rhbz#2549876
+
 * Fri Jul 17 2026 Fedora Release Engineering <releng@fedoraproject.org> - 1.98.8-2
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_45_Mass_Rebuild
 
